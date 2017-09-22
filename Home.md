@@ -12,3 +12,4 @@ Given the desired company we plan to gather multiple fields with correct formatt
 Building on the MVP and feature 1 we plan to size up our data scraping by gathering information from multiple companies as requested by Value Centric. Users will be able to go to different companies websites and scrape data. 
 
 ## Roles: 
+Kim: GUI 
