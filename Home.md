@@ -11,7 +11,7 @@ Given the desired company we plan to gather multiple fields, (location, hours, n
 ## 1.2  Feature 2: Multiple Companies
 Building on the MVP and feature 1 we plan to size up our data scraping by gathering information from multiple companies as requested by a company. Users will be able to go to different companies websites and scrape data. 
 
-## Roles (Subject to change at companies digression): 
+## Roles (Subject to change at companies discretion): 
 Kim: In charge of GUI front end development
 Nick: Scrapping backend development
 Stephanie: Output format developer
