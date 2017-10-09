@@ -23,6 +23,6 @@ alone application that integrates with talend but can be executed without openin
 and running the job.
 
 ## Roles (Subject to change at companies discretion): 
--Kim: GUI, Scraping code
--Nick: Scrapping, Talend job integration for code
--Stephanie: Scraping, Talend output integration with company
+-Kim: GUI, Scraping code  
+-Nick: Scrapping, Talend job integration for code  
+-Stephanie: Scraping, Talend output integration with company  
