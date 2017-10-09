@@ -3,7 +3,7 @@
 We are building a Talend job that scrapes and creates into a delimited text file. Users will be able to go to a website and scrape information off of it, as well as format the information in an easy to read format.
 
 ## 1. Project standards: MVP
-Using the java library jsoup, we will scrape the web of a pharmacy company (CVS) to
+Using the java library jsoup, we will scrape the web of a pharmacy company (CVS) throughout one state to
 retrieve information about locations, store numbers, and phone number. This information
 will be used for updating databases as needed. 
  
