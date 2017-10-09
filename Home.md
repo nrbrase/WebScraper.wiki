@@ -3,13 +3,24 @@
 We are building a Talend job that scrapes and creates into a delimited text file. Users will be able to go to a website and scrape information off of it, as well as format the information in an easy to read format.
 
 ## 1. Project standards: MVP
-Using the open source framework ‘Talend Open Source Tool For Data Integration’ we plan to scrape location data  field from a desired company's site given by a company and store that in the format specified by the company. 
+Using the java library jsoup, we will scrape the web of a pharmacy company (CVS) to
+retrieve information about locations, store numbers, and phone number. This information
+will be used for updating databases as needed. 
  
-## 1.1  Feature 1: Multiple Fields
-Given the desired company we plan to gather multiple fields, (location, hours, number) with correct formatting as specified by a company. Users will be able to format their file with multiple categories.
- 
+## 1.1  Feature 1: Talend Integration data output
+Given the desired company (CVS) we plan to integrate the data scraping code with
+talend open source studio as requested, and format the output as needed by the
+company. This will ensure our data retrieved can be joined with the companies formatted
+talend jobs.
+
 ## 1.2  Feature 2: Multiple Companies
-Building on the MVP and feature 1 we plan to size up our data scraping by gathering information from multiple companies as requested by a company. Users will be able to go to different companies websites and scrape data. 
+To gather further information per the company's request, we will add additional
+pharmacies to gather information from such as the MVP.
+
+## 1.3 Feature 3: Stand alone client program
+As feature 1 integrates Talend open studio, we will complete this program as a stand
+alone application that integrates with talend but can be executed without opening talend
+and running the job.
 
 ## Roles (Subject to change at companies discretion): 
 Kim: In charge of GUI front end development
