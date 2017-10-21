@@ -7,21 +7,25 @@ Using the java library jsoup, we will scrape the web of a pharmacy company (CVS)
 retrieve information about locations, store numbers, and phone number. This information
 will be used for updating databases as needed. 
  
-## 1.1  Feature 1: Talend Integration data output
-Given the desired company (CVS) we plan to integrate the data scraping code with
-talend open source studio as requested, and format the output as needed by the
-company. This will ensure our data retrieved can be joined with the companies formatted
-talend jobs.
+## 1.1  Feature 1: Parallel running
+Given the desired company (CVS) we plan to integrate the data scraping to run in parallel. This will speed up the run time and produce the results in a usable time frame. Running in parallel will give the option to select the number of threads. 
 
 ## 1.2  Feature 2: All Locations
 Using one pharmacy (CVS) we will scrape every state and gather all of the location information: Location, store numbers, and phone numbers. 
 
-## 1.3 Feature 3: Stand alone client program
-As feature 1 integrates Talend open studio, we will complete this program as a stand
-alone application that integrates with talend but can be executed without opening talend
-and running the job.
+## 1.3 Feature 3: Progress bar
+Given the state we will show a loading progress bar as each location is printed. Example, if NY has 50 locations, it will show the progress as each location is being grabbed. So at 25 locations from NY, it will be at 50% loaded.
 
 ## Roles (Subject to change at companies discretion): 
-Kim: GUI, Scraping code  
-Nick: Scrapping, Talend job integration for code  
-Stephanie: Scraping, Talend output integration with company  
+Kim: GUI, Scrape output, youtube uploads 
+1. Setup basic GUI
+2. Tab delimited output
+3. Youtube uploads for each section of the project
+Nick: Scrapping, parallel running, dropdown menu
+1. Scrape CVS for the store information given
+2. Run the scrape in parallel for faster usable runtime
+3. Create a dropdown menu to select the state of choice
+Stephanie: Create a landing page, general documentation
+1. Landing page creation via requirements on course website
+2. Update general documentation, readme, how to's
+
