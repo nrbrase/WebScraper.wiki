@@ -1,4 +1,4 @@
-##### Welcome to the Talend-DS wiki!
+##### Welcome to the WebScraper Wiki!
 
 We are building a web scraper that collects data and stores the information in an organized text file. Users will be able to go to a website and scrape information off of it, as well as format the information in an easy to read fashion.
 
