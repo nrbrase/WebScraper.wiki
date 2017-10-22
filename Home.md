@@ -17,11 +17,10 @@ Using one pharmacy (CVS) we will scrape every state and gather all of the locati
 Given the state we will show a loading progress bar as each location is printed. Example, if NY has 50 locations, it will show the progress as each location is being grabbed. So at 25 locations from NY, it will be at 50% loaded.
 
 ## Roles (Subject to change at companies discretion): 
-Kim: Scraping, GUI, output, youtube uploads 
+Kim: Scraping, GUI, youtube uploads 
 1. Scrape CVS for the store information given
 2. Setup basic GUI
-3. Organized output
-4. Youtube uploads for each section of the project
+3. Youtube uploads for each section of the project
 
 Nick: Scraping, parallel running, dropdown menu
 1. Scrape CVS for the store information given
