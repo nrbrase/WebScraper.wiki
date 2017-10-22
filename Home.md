@@ -1,10 +1,10 @@
 ##### Welcome to the Talend-DS wiki!
 
-We are building a Talend job that scrapes and creates into a delimited text file. Users will be able to go to a website and scrape information off of it, as well as format the information in an easy to read format.
+We are building a web scraper that collects data and stores the information in an organized text file. Users will be able to go to a website and scrape information off of it, as well as format the information in an easy to read fashion.
 
 ## 1. Project standards: MVP
 Using the java library jsoup, we will scrape the web of a pharmacy company (CVS) throughout one state to
-retrieve information about locations, store numbers, and phone number. This information
+retrieve information about locations, store numbers, and phone numbers. This information
 will be used for updating databases as needed. 
  
 ## 1.1  Feature 1: Parallel running
@@ -17,12 +17,13 @@ Using one pharmacy (CVS) we will scrape every state and gather all of the locati
 Given the state we will show a loading progress bar as each location is printed. Example, if NY has 50 locations, it will show the progress as each location is being grabbed. So at 25 locations from NY, it will be at 50% loaded.
 
 ## Roles (Subject to change at companies discretion): 
-Kim: GUI, Scrape output, youtube uploads 
-1. Setup basic GUI
-2. Tab delimited output
-3. Youtube uploads for each section of the project
+Kim: Scraping, GUI, output, youtube uploads 
+1. Scrape CVS for the store information given
+2. Setup basic GUI
+3. Organized output
+4. Youtube uploads for each section of the project
 
-Nick: Scrapping, parallel running, dropdown menu
+Nick: Scraping, parallel running, dropdown menu
 1. Scrape CVS for the store information given
 2. Run the scrape in parallel for faster usable runtime
 3. Create a dropdown menu to select the state of choice
