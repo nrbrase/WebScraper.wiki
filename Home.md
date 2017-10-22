@@ -21,10 +21,12 @@ Kim: GUI, Scrape output, youtube uploads
 1. Setup basic GUI
 2. Tab delimited output
 3. Youtube uploads for each section of the project
+
 Nick: Scrapping, parallel running, dropdown menu
 1. Scrape CVS for the store information given
 2. Run the scrape in parallel for faster usable runtime
 3. Create a dropdown menu to select the state of choice
+
 Stephanie: Create a landing page, general documentation
 1. Landing page creation via requirements on course website
 2. Update general documentation, readme, how to's
