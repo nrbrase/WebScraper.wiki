@@ -1,0 +1,11 @@
+### How this works
+WebScraper.jar is a program that allows users to chose a state and scrape store information from that state for CVS.
+
+### How to add to this project
+When the developers of this program are looking for outside developer help, an issue is created on this GitHub Repository and are labeled with the Help Wanted tag. 
+
+### Getting started
+In master, there is a zip folder that contains the code and external libraries that will be needed to run this program. We use Eclipse to test our code. Please download Eclipse using one of these links:  
+- Windows: [32-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32.zip), [64-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-win32-x86_64.zip)
+- Mac Cocoa: [64-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-macosx-cocoa-x86_64.tar.gz)
+- Linux: [32-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-linux-gtk.tar.gz), [64-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-linux-gtk-x86_64.tar.gz)
