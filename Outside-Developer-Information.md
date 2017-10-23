@@ -11,7 +11,7 @@ In master, there is a zip folder that contains the code and external libraries t
 - Linux: [32-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-linux-gtk.tar.gz), [64-bit](http://www.eclipse.org/downloads/download.php?file=/technology/epp/downloads/release/neon/3/eclipse-java-neon-3-linux-gtk-x86_64.tar.gz)
 
 ## Forking the Repository
-In order to contribute, please fork this repository. To do this click the fork button that is in the top right corner of the repository. Once this is done you will have a copy to work on your task.
+In order to contribute, please fork this repository from the master branch. To do this click the fork button that is in the top right corner of the repository. Once this is done you will have a copy to work on your task.
 
 ## Clone Fork
 Once you forked the repository, you can now clone the repo to your local machine. If you are unsure on how to do this feel free to contact a team member on the team [Ryver channel](https://cseub.ryver.com/index.html#forums/1159961/chat). This will contain everything you need to work on your task.
