@@ -27,3 +27,6 @@ Once you forked the repository, you can now clone the repo to your local machine
 8. Click Add External JARs and add jsoup-1.10.3.jar from the cloned fork folder
 9. Hit Open -> Apply -> OK  
 10. You are set up to start working on your task
+
+## Completed Task
+When you have completed your task, please create a pull request and set whoever made the help wanted issue you are addressing as the reviewer
