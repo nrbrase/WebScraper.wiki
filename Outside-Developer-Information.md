@@ -23,6 +23,7 @@ Once you forked the repository, you can now clone the repo to your local machine
 4. Open the project with the down arrow and right click on src, select New -> Package
 5. Name the package webby and click Finish
 6. Drag GUI.java and readAllLinks.java into the webby package - make sure you chose linked instead of copy, and hit OK
-7. Right click on the porject in Eclipse and select Build Path -> Configure Build Path
+7. Right click on the project in Eclipse and select Build Path -> Configure Build Path
 8. Click Add External JARs and add jsoup-1.10.3.jar from the unzipped folder
-9. Hit Open -> Apply -> OK and you are set up to start working on your task
+9. Hit Open -> Apply -> OK
+You are set up to start working on your task
