@@ -14,7 +14,7 @@ Given the desired company (CVS) we plan to integrate the data scraping to run in
 Using one pharmacy (CVS) we will scrape every state and gather all of the location information: Location, store numbers, and phone numbers. 
 
 ## 1.3 Feature 3: Progress bar
-Given the state we will show a loading progress bar as each location is printed. Example, if NY has 50 locations, it will show the progress as each location is being grabbed. So at 25 locations from NY, it will be at 50% loaded.
+Given the state we will show a loading progress bar as each location is printed. This will be indeterminate progress bar to show that it is scraping.
 
 ## Roles (Subject to change at companies discretion): 
 Kim: Scraping, GUI, youtube uploads 
@@ -27,7 +27,7 @@ Nick: Scraping, parallel running, dropdown menu
 2. Run the scrape in parallel for faster usable runtime
 3. Create a dropdown menu to select the state of choice
 
-Stephanie: Create a landing page, general documentation
+Stephanie: Create a landing page, progress bar in GUI, general documentation
 1. Landing page creation via requirements on course website
-2. Update general documentation, readme, how to's
-
+2. Add indeterminate progress bar to main GUI for users to know that it is making progress
+3. Update general documentation, readme, how to's
