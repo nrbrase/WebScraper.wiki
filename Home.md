@@ -20,7 +20,8 @@ Given the state we will show a loading progress bar as each location is printed.
 Kim: Scraping, GUI, youtube uploads 
 1. Scrape CVS for the store information given
 2. Setup basic GUI
-3. Youtube uploads for each section of the project
+3. Format Output
+4. Youtube uploads for each section of the project
 
 Nick: Scraping, parallel running, dropdown menu
 1. Scrape CVS for the store information given
