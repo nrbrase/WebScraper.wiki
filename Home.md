@@ -8,7 +8,7 @@ retrieve information about locations, store numbers, and phone numbers. This inf
 will be used for updating databases as needed. 
  
 ## 1.1  Feature 1: Parallel running
-Given the desired company (CVS) we plan to integrate the data scraping to run in parallel. This will speed up the run time and produce the results in a usable time frame. Running in parallel will give the option to select the number of threads. 
+Given the desired company (CVS) we plan to integrate the data scraping to run in parallel. This will speed up the run time and produce the results in a usable time frame. 
 
 ## 1.2  Feature 2: All Locations
 Using one pharmacy (CVS) we will scrape every state and gather all of the location information: Location, store numbers, and phone numbers. 
