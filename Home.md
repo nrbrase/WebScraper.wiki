@@ -1,6 +1,6 @@
 ##### Welcome to the WebScraper Wiki!
 
-We are building a web scraper that collects data and stores the information in an organized text file. Users will be able to go to a website and scrape information off of it, as well as format the information in an easy to read fashion.
+We are building a web scraper that collects data and stores the information in a text file. Users will be able to go to a website and scrape information off of it.
 
 ## 1. Project standards: MVP
 Using the java library jsoup, we will scrape the web of a pharmacy company (CVS) throughout one state to
@@ -16,7 +16,7 @@ Using one pharmacy (CVS) we will scrape every state and gather all of the locati
 ## 1.3 Feature 3: Progress bar
 Given the state we will show a loading progress bar as each location is printed. This will be indeterminate progress bar to show that it is scraping.
 
-## Roles (Subject to change at companies discretion): 
+## Roles (Subject to change at companies/groups discretion): 
 Kim: Scraping, GUI, youtube uploads 
 1. Scrape CVS for the store information given
 2. Setup basic GUI
